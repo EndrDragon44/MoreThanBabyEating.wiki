@@ -4,22 +4,6 @@
   <h3>These pages will serve as a guide for the mod. Obviously, they contain spoilers, but since the mod has grown and some things are not obvious, I am making the content of the mod's gameplay available. Recipes, Mob Info, and "Lore" can be found here.</h3>
   <h2>Again, spoilers ahead!!!!</h2>
 <br><br>
-<table style="width: 100%; border-collapse: collapse; text-align: center;">
-  <thead>
-    <tr>
-      <th colspan="3" style="border: 1px solid #ccc; height: 50px; padding: 0 40px; box-sizing: border-box;">
-        <a>Main Categories</a>
-      </th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td style="border: 1px solid #ccc; padding: 10px;">Items</td>
-      <td style="border: 1px solid #ccc; padding: 10px;">Mobs</td>
-      <td style="border: 1px solid #ccc; padding: 10px;">Other</td>
-    </tr>
-  </tbody>
-</table>
 </div>
 
 
