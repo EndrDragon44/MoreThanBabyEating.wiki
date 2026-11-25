@@ -19,9 +19,9 @@
 
 <a href=""><img src="https://img.shields.io/badge/Other-238636?style=plastic" height="40" /></a><br>
 <kbd>
-<a href="">» Miscellaneous</a> <br><br>
-<a href="">» Progression</a> <br><br>
-<a href="">» Guides </a> <br><br>
-<a href="">» Dimensions </a> <br><br>
-<a href="">» Lore and Credits </a><br><br>
+<a href="Other-‐-Miscellaneous">» Miscellaneous</a> <br><br>
+<a href="Other-‐-Progression">» Progression</a> <br><br>
+<a href="Other-‐-Guides">» Guides </a> <br><br>
+<a href="Other-‐-Dimensions">» Dimensions </a> <br><br>
+<a href="Other-‐-Lore-and-Credits">» Lore and Credits </a><br><br>
 </kbd>
